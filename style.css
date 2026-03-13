@@ -1,0 +1,831 @@
+/* General Tags Style */
+
+body {
+    margin: 0;
+    font-family: "Exo", sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* General Classes Style */
+
+.container {
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+}
+
+.float-left {
+    float: left;
+}
+
+.float-right {
+    float: right;
+}
+
+.clr-fix {
+    clear: both;
+}
+
+.inline-block {
+    display: inline-block;
+}
+
+.feature {
+    text-align: left;
+}
+
+.bad {
+    color: red;
+}
+
+/* Sections Style */
+
+/* NavBar Section Style */
+#navBar {
+    height: 50px;
+    padding: 10px;
+    background-color: #f5f3ff;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    z-index: 999;
+    border-bottom: #e0d0d0 solid 1px;
+}
+
+.nav-content {
+    width: 80%;
+    margin: auto;
+}
+
+.nav-logo {
+    width: 50%;
+}
+
+.img-wrapper {
+    width: 30px;
+    height: 30px;
+    padding: 8px 8px;
+    border-radius: 10px;
+    display: inline-block;
+    background-color: #8e51ff;
+}
+
+.img-wrapper img {
+    width: 90%;
+}
+
+.nav-logo p {
+    display: inline;
+    margin-left: 10px;
+    padding-bottom: 50px;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #333333;
+}
+
+.nav-links {
+    width: 50%;
+    margin-top: 12px;
+    text-align: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #333333;
+    cursor: pointer;
+}
+
+.nav-links .home-link {
+    color: #7f22fe;
+    border-bottom: #7f22fe solid 2px;
+}
+
+/* Hero Section Style */
+
+.hero-img {
+    width: 42%;
+    margin-top: 50px;
+    margin-right: 50px;
+    padding: 20px;
+    border: #e0d0d0 solid 1px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.hero-img img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+.hero-img .discount {
+    width: fit-content;
+    padding: 5px 15px 5px 15px;
+    border-radius: 100px;
+    background-color: #8e51ff;
+    color: white;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    z-index: 9999;
+}
+
+.hero-content {
+    width: 50%;
+    margin-top: 50px;
+}
+
+.hero-content .specifications {
+    width: fit-content;
+    padding: 5px 15px 5px 15px;
+    border-radius: 100px;
+    background-color: #a684ff;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.hero-content h1 {
+    margin: 5px 0 0 0;
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 60px;
+    color: #333333;
+}
+
+.hero-content h1 span {
+    color: #8e51ff;
+}
+
+.hero-content p {
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 33px;
+    color: #333333;
+}
+
+.hero-content span {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #333333;
+}
+
+.hero-content span del {
+    margin: 0 10px 200px 10px;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+    color: #333333;
+}
+
+.hero-content .saving {
+    width: fit-content;
+    padding: 5px 15px 5px 15px;
+    background-color: #ffe2e2;
+    border-radius: 100px;
+}
+
+.hero-content .saving p {
+    margin: 0;
+    color: #e7000b;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+}
+
+.cart-btn {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 100px;
+    background-color: #8e51ff;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    border: none;
+    cursor: pointer;
+}
+
+.wishlist-btn {
+    width: 100%;
+    margin-top: 20px;
+    border-radius: 100px;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    background-color: white;
+    border: #333333 solid 1px;
+    cursor: pointer;
+}
+
+.hero-content button img {
+    width: 5%;
+    vertical-align: middle;
+}
+
+.hero-content button p {
+    margin: 15px 5px;
+    vertical-align: middle;
+}
+
+.hero-content .cart-btn p {
+    color: white;
+}
+
+.hero-content .wishlist-btn p {
+    color: #333333;
+}
+
+/* Comparison Section Style */
+
+.comparison-header {
+    text-align: center;
+}
+
+.comparison-header h2 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #333333;
+}
+
+.comparison-header h2 span {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #8e51ff;
+}
+
+.comparison-header p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #333333;
+}
+
+.comparison-table {
+    padding: 25px 15px;
+    border: #333333 solid 1px;
+    border-radius: 20px;
+}
+
+.comparison-table table {
+    width: 100%;
+    text-align: center;
+}
+
+.comparison-header table td {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #333333;
+}
+
+.comparison-table table th {
+    border-bottom: #333333 solid 2px;
+    padding-bottom: 20px;
+}
+
+.comparison-table table .feature-head {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #333333;
+}
+
+.comparison-table table th h3 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #333333;
+}
+
+.comparison-table table th .special-header {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #7f22fe;
+}
+
+.comparison-table table th span {
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    color: #6a7282;
+}
+
+.comparison-table table th .special-desc {
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    color: #8e51ff;
+}
+
+.comparison-table table tbody td {
+    border-bottom: #333333 solid 1px;
+    padding: 20px;
+}
+
+.comparison-table table td img {
+    width: 4%;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.comparison-table table .feature span {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #333333;
+}
+
+.comparison-table table .just-for-now {
+    width: fit-content;
+    padding: 5px 15px 5px 15px;
+    margin: auto;
+    border-radius: 100px;
+    background-color: #8e51ff;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+
+.comparison-table table .our-prod-price {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #7008e7;
+}
+
+.comparison-table table .other-prod-price {
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #333333;
+}
+
+.comparison-table table tfoot td {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #333333;
+    padding: 20px;
+}
+
+.comparison-winner {
+    width: fit-content;
+    margin: 30px auto 50px auto;
+    padding: 20px;
+    text-align: center;
+    background-color: white;
+    border: #333333 solid 1px;
+    border-radius: 15px;
+}
+
+.comparison-winner .winner {
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    color: #00a63e;
+}
+
+.comparison-winner h3 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+}
+
+.comparison-winner p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+}
+
+/* Customer Reviews Section Style */
+
+.customer-reviews-header {
+    text-align: center;
+}
+
+.customer-reviews-header h2 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #333333;
+}
+
+.customer-reviews-header h2 span {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #7f22fe;
+}
+
+.customer-reviews-header p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #333333;
+}
+
+.rating-summary {
+    width: 30%;
+    border: #333333 solid 1px;
+    border-radius: 20px;
+    padding: 0 10px 0 10px;
+    margin-top: 40px;
+    position: sticky;
+    top: 70px;
+}
+
+.rating-details {
+    text-align: center;
+}
+
+.rating-details h3 {
+    font-size: 60px;
+    font-weight: 700;
+    line-height: 35px;
+    color: #333333;
+    margin-bottom: 0;
+}
+
+.rating-details p {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #333333;
+}
+
+.rating-details .bar {
+    width: 70%;
+    height: 10px;
+    background-color: #e5e7eb;
+    margin: auto;
+    border-radius: 15px;
+}
+
+.rating-details .common-bars {
+    height: 10px;
+    background-color: #f0b100;
+    border-radius: 15px;
+}
+
+.rating-details .bar .five-star-progress {
+    width: 78%;
+}
+
+.rating-details .bar .four-star-progress {
+    width: 15%;
+}
+
+.rating-details .bar .three-star-progress {
+    width: 5%;
+}
+
+.rating-details .bar .two-star-progress {
+    width: 1.5%;
+}
+
+.rating-details .bar .one-star-progress {
+    width: 0.5%;
+}
+
+.span-outer-space {
+    margin: 10px;
+}
+
+.rating-details hr {
+    margin: 15px;
+    background-color: #333333;
+}
+
+.rating-details .summary-footer {
+    margin: 15px;
+}
+
+.rating-details .summary-footer span {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #333333;
+}
+
+.rating-details .summary-footer p {
+    margin: 0;
+}
+
+.cards {
+    width: 65%;
+    margin-left: 39px;
+    margin-top: 40px;
+}
+
+.cards .customer-card {
+    border: #333333 2px solid;
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 25px;
+}
+
+.cards .customer-card img {
+    width: 7%;
+    border: #333333 solid 3px;
+    border-radius: 50%;
+}
+
+.customer-card .customer-name h4 {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #333333;
+    margin: 0 0 0 10px;
+}
+
+.customer-card .customer-name p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #333333;
+    margin: 10px 0 10px 10px;
+}
+
+.customer-card .review-details .purchase {
+    width: fit-content;
+    height: 15px;
+    background-color: #c8c6d4;
+    padding: 5px;
+    border-radius: 15px;
+    color: #5d0ec0;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 16px;
+}
+
+.customer-card .review-details p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #333333;
+    margin: 5px 0 0 10px;
+}
+
+.customer-card .experience {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29px;
+    color: #333333;
+}
+
+.cards .load-btn {
+    margin: auto;
+    text-align: center;
+    margin-top: 50px;
+}
+
+.cards .load-btn button {
+    width: 35%;
+    height: 50px;
+    border-radius: 100px;
+    border: none;
+    background-color: #8e51ff;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: white;
+    cursor: pointer;
+}
+
+/* Accessory Section Style */
+
+.accessory-header {
+    text-align: center;
+    margin-top: 150px;
+}
+
+.accessory-header h2 {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #333333;
+}
+
+.accessory-header h2 span {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 40px;
+    color: #7f22fe;
+}
+
+.accessory-header p {
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 28px;
+    color: #333333;
+}
+
+.accessory-card {
+    width: 22%;
+    margin: 50px 0 50px 12px;
+    padding: 25px 0 25px 20px;
+    position: relative;
+    border: #333333 solid 1px;
+    border-radius: 20px;
+}
+
+.accessory-card img {
+    width: 90%;
+    border-radius: 15px;
+}
+
+.accessory-card h3 {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    color: #333333;
+}
+
+.accessory-card p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #333333;
+}
+
+.accessory-card span {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: #333333;
+}
+
+.accessory-card button {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    background-color: #8e51ff;
+    color: white;
+    width: 120px;
+    height: 40px;
+    border: none;
+    border-radius: 20px;
+    margin-left: 65px;
+    cursor: pointer;
+}
+
+.accessory-card .desc {
+    width: fit-content;
+    height: 20px;
+    padding: 5px 10px;
+    border-radius: 15px;
+    background-color: #00a63e;
+    position: absolute;
+    top: 40px;
+    left: 35px;
+}
+
+.accessory-card .card-one-desc {
+    background-color: #00BBA7;
+}
+
+.accessory-card .card-two-desc {
+    background-color: #00c950;
+}
+
+.accessory-card .card-three-desc {
+    background-color: #00b8db;
+}
+
+.accessory-card .card-four-desc {
+    background-color: #ff6900;
+}
+
+.more-products {
+    text-align: center;
+}
+
+.more-products button {
+    width: 20%;
+    height: 60px;
+    border-radius: 100px;
+    border: #8e51ff solid 2px;
+    background-color: #f7f5ff;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    color: #8e51ff;
+    cursor: pointer;
+}
+
+/* Footer Section Style */
+
+#footer {
+    background-color: #101828;
+}
+
+.footer-container {
+    width: 80%;
+    margin: auto;
+    margin-top: 100px;
+    padding-top: 50px;
+}
+
+.footer-desc,
+.footer-products,
+.footer-support {
+    width: 24%;
+    margin-right: 45px;
+}
+
+.footer-company {
+    width: 16%;
+}
+
+.content .footer-desc h3 {
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+    color: white;
+}
+
+.content .footer-desc p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+    color: white;
+    margin: 10px 0;
+}
+
+.content .footer-desc a img {
+    margin: 10px 10px 10px 0;
+    width: 15%;
+    background-color: #25334f;
+    border-radius: 10px;
+}
+
+.content h3 {
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    color: white;
+}
+
+.content ul {
+    margin: 0;
+    padding: 0;
+}
+
+.content ul li {
+    list-style: none;
+    margin: 15px 0 0 0;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #b8a8a8;
+    cursor: pointer;
+}
+
+.footer-container hr {
+    margin: 40px 0 40px 0;
+    border: #333333 solid 1px;
+}
+
+.copy-right p {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: white;
+}
+
+.copy-right .ways-to-pay {
+    width: 10%;
+    padding: 10px;
+    margin: 0 15px 50px 0;
+    text-align: center;
+    border-radius: 15px;
+    background-color: white;
+}
+
+.special-payment {
+    width: 5%;
+    padding: 10px;
+    margin: 0 15px 0 0;
+    text-align: center;
+    border-radius: 15px;
+    background-color: white;
+}
+
+.copy-right img {
+    width: 70%;
+    margin: 0;
+}
